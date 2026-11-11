@@ -1,0 +1,14 @@
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/exercise-1/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll

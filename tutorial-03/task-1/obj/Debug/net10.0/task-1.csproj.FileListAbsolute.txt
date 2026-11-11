@@ -1,0 +1,14 @@
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/bin/Debug/net10.0/task-1
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/bin/Debug/net10.0/task-1.deps.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/bin/Debug/net10.0/task-1.runtimeconfig.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/bin/Debug/net10.0/task-1.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/bin/Debug/net10.0/task-1.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.AssemblyInfoInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.AssemblyInfo.cs
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.csproj.CoreCompileInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/refint/task-1.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/task-1.genruntimeconfig.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-03/task-1/obj/Debug/net10.0/ref/task-1.dll
