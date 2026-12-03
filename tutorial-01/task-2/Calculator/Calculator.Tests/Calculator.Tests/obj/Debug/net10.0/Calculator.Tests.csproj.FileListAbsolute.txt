@@ -98,3 +98,8 @@
 /Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/obj/Debug/net10.0/Calculator.Tests.pdb
 /Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/obj/Debug/net10.0/Calculator.Tests.genruntimeconfig.cache
 /Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/obj/Debug/net10.0/ref/Calculator.Tests.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/bin/Debug/net10.0/Castle.Core.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/bin/Debug/net10.0/Moq.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/bin/Debug/net10.0/System.Diagnostics.EventLog.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.Messages.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator.Tests/Calculator.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.dll
