@@ -1,0 +1,12 @@
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/bin/Debug/net10.0/Calculator.deps.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/bin/Debug/net10.0/Calculator.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/bin/Debug/net10.0/Calculator.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfoInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfo.cs
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.csproj.CoreCompileInputs.cache
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.sourcelink.json
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/refint/Calculator.dll
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/Calculator.pdb
+/Users/minthwayhtut/university-exercises/winter-semester-2026-2027/software-service-engineering/tutorial-01/task-2/Calculator/Calculator/obj/Debug/net10.0/ref/Calculator.dll
